@@ -30,7 +30,7 @@ package_id = "jerseydevil.diagnostics"
 start_here = "packaging/release/START_HERE.txt"
 files = [
     "README.md",
-    "LICENSE",
+    "LICENSE", "PERMISSIONS.md",
     "RELEASE_NOTES.md",
     { from = "packaging/release/VERSION", to = "VERSION" },
     { from = "packaging/release/input.ini", to = "input.ini" },
