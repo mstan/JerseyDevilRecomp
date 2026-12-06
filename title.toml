@@ -7,6 +7,7 @@ diagnostics_id = "jerseydevil.diagnostics"
 widescreen_mod = "jerseydevil.enhancement.widescreen"
 
 [build]
+diagnostics_osd = true
 hook_sources = ["src/mods/jersey_widescreen_plugin.c"]
 excluded_builtin_mods = ["psx.enhancement.hd-textures"]
 disabled_mods = ["jerseydevil.enhancement.frame-interpolation"]
