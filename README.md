@@ -123,7 +123,7 @@ pinned here as submodules.
 
 ```sh
 git submodule update --init --recursive
-python psxrecomp/tools/title.py build --project-root . --disc "iso/Jersey Devil (USA).cue" --jobs 4
+python psxrecomp/tools/title.py build --project-root . --disc "iso/Jersey Devil (USA).cue" --bios ORIGINAL_SCPH1001.BIN --jobs 4
 ```
 
 The default quick result is `build/quick/JerseyDevil_Recompiled.exe`. The launcher can run

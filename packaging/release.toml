@@ -20,7 +20,7 @@ mode = "cache"
 profile = "aot/overlays.json"
 
 [overlay_toolchain]
-ship = true
+ship = false
 
 [diagnostics]
 game_id = "SCUS-94907"
