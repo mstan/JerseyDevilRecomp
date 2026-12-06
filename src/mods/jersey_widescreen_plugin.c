@@ -336,6 +336,11 @@ static void jersey_widescreen_16_9_activate(void) {
     s_widescreen_enabled = 1;
 }
 
+static void jersey_widescreen_21_9_activate(void) {
+    (void)psx_mod_set_fixed_display_aspect(21u, 9u);
+    s_widescreen_enabled = 1;
+}
+
 static void jersey_widescreen_adaptive_activate(void) {
     (void)psx_mod_set_fixed_display_aspect(16u, 9u);
     (void)psx_mod_set_adaptive_display_aspect(32u, 9u);
@@ -343,6 +348,8 @@ static void jersey_widescreen_adaptive_activate(void) {
 }
 
 PSX_MOD_CONSTRUCTOR(jersey_register_widescreen_plugins) {
+    (void)psx_mod_register_activation_plugin(
+        "jerseydevil.widescreen.21-9", jersey_widescreen_21_9_activate);
     (void)psx_mod_register_activation_plugin(
         "jerseydevil.widescreen.16-9", jersey_widescreen_16_9_activate);
     (void)psx_mod_register_activation_plugin(
