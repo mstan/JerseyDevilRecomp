@@ -31,7 +31,7 @@ known_crc32 = [
 
 [recompiler]
 seeds = "seeds/ghidra_funcs.txt"
-out_dir = "generated"
+out_dir = "build/generated/game"
 strict = true
 mod_function_entry_funcs = ["0x80045770", "0x80045240", "0x8003438C", "0x8003FCCC", "0x800341F0", "0x8003F79C"]
 mod_instruction_sites = ["0x8001391C", "0x80013F04", "0x8001454C", "0x80013914", "0x80013E28", "0x8001446C"]
@@ -50,7 +50,7 @@ default_mode = "digital"
 multitap_analog = true
 
 [widescreen]
-# The default-disabled Widescreen mod owns aspect selection.
+# The Widescreen mod owns aspect selection.
 offer = false
 offer_ultrawide = false
 adaptive_view = true

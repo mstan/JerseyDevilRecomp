@@ -20,7 +20,7 @@ mode = "cache"
 profile = "aot/overlays.json"
 
 [overlay_toolchain]
-ship = true
+ship = false
 
 [diagnostics]
 game_id = "SCUS-94907"
@@ -39,7 +39,6 @@ files = [
 ]
 
 [linux]
-app_run = "packaging/linux/AppRun"
 desktop_file = "packaging/linux/io.github.mstan.JerseyDevilRecomp.desktop"
 icon = "launcher_assets/img/boxart.tga"
 payload_dir = "jerseydevilrecomp"

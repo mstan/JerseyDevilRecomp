@@ -117,17 +117,16 @@ repository.
 ## For developers
 
 This repo holds the settings and the small amount of glue code for Jersey Devil.
-The actual engine is the [psxrecomp](https://github.com/mstan/psxrecomp)
-framework and the [recomp-ui](https://github.com/mstan/recomp-ui) launcher, both
+The actual engine is the [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp)
+framework and the [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui) launcher, both
 pinned here as submodules.
 
 ```sh
 git submodule update --init --recursive
-python psxrecomp/psxrecomp_cli.py generate --config game.toml --project-root . --disc "iso/Jersey Devil (USA).cue"
-python psxrecomp/psxrecomp_cli.py rebuild  --config game.toml --project-root . --build-dir build-release --no-pgo
+python psxrecomp/tools/title.py build --project-root . --disc "iso/Jersey Devil (USA).cue" --bios ORIGINAL_SCPH1001.BIN --jobs 4
 ```
 
-The result is `build-release/JerseyDevil_Recompiled.exe`. The launcher can run
+The default quick result is `build/quick/JerseyDevil_Recompiled.exe`. The launcher can run
 the same two steps for you. Full setup notes are in the
 [framework guide](psxrecomp/docs/GAME_PROJECT_SETUP.md).
 
@@ -150,7 +149,7 @@ remain unchanged. With local static overlay captures, check the original
 clip instructions using:
 
 ```sh
-python tests/check_renderer_bounds.py --captures generated/static_exe_captures.json
+python tests/check_renderer_bounds.py --captures build/generated/game/static_exe_captures.json
 ```
 
 To check other decoded banks, pass their local PS-X EXE wrappers with repeated

@@ -1,22 +1,23 @@
-format_version = 5
+format_version = 15
 id = "jerseydevil.enhancement.widescreen"
 version = "1.0.0"
-name = "Jersey Devil Widescreen"
+name = "Widescreen"
 author = "mstan"
-description = "Adds a default-disabled launcher selector for Jersey Devil's widescreen aspect. Adaptive follows live resize from 4:3 through the runtime-supported 32:9 limit."
+description = "Adds a launcher selector for Jersey Devil's widescreen aspect. Adaptive follows live resize from 4:3 through the runtime-supported 32:9 limit."
 resolver = "declarative"
 save_compatibility = "shared"
 
 [[target]]
 game_id = "SCUS-94907"
-exe_sha256 = "7e2bbb9d948a245bec5ce937b125c4e69ceb079e0332b220301accae768a16c9"
+[target.disc_files]
+"SCUS_949.07" = "7e2bbb9d948a245bec5ce937b125c4e69ceb079e0332b220301accae768a16c9"
 
 [[feature]]
 id = "widescreen"
 name = "Widescreen"
 description = "Choose a fixed or resize-driven widescreen aspect for the runtime's Jersey Devil widescreen mode."
 group = "Display"
-default_enabled = false
+default_enabled = true
 
 [[option]]
 feature = "widescreen"
@@ -32,8 +33,12 @@ value = "16:9"
 label = "16:9"
 
 [[option.choice]]
+value = "21:9"
+label = "21:9"
+
+[[option.choice]]
 value = "adaptive"
-label = "Adaptive"
+label = "Fit to screen"
 
 [[plugin]]
 feature = "widescreen"
@@ -48,3 +53,8 @@ when = { aspect = "adaptive" }
 [[plugin]]
 feature = "widescreen"
 id = "jerseydevil.widescreen.final-ot"
+
+[[plugin]]
+feature = "widescreen"
+id = "jerseydevil.widescreen.21-9"
+when = { aspect = "21:9" }
