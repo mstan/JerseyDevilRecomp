@@ -1,4 +1,4 @@
-format_version = 5
+format_version = 15
 id = "jerseydevil.enhancement.widescreen"
 version = "1.0.0"
 name = "Widescreen"
@@ -9,7 +9,8 @@ save_compatibility = "shared"
 
 [[target]]
 game_id = "SCUS-94907"
-exe_sha256 = "7e2bbb9d948a245bec5ce937b125c4e69ceb079e0332b220301accae768a16c9"
+[target.disc_files]
+"SCUS_949.07" = "7e2bbb9d948a245bec5ce937b125c4e69ceb079e0332b220301accae768a16c9"
 
 [[feature]]
 id = "widescreen"
