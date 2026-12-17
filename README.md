@@ -116,6 +116,8 @@ repository.
 
 ## For developers
 
+Install stable Rust and Cargo for the engine to decompress the original code banks at build time.
+
 This repo holds the settings and the small amount of glue code for Jersey Devil.
 The actual engine is the [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp)
 framework and the [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui) launcher, both
