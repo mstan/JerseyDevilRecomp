@@ -1,5 +1,9 @@
 # Jersey Devil Recompiled release notes
 
+## v0.3.4
+
+Widescreen no longer refuses verified discs, and the game starts in widescreen right away. The launcher and engine are up to date, and `gamecontrollerdb.txt` next to the game is read when the launcher is skipped. Save states from older versions do not load; memory cards are kept.
+
 ## v0.3.3 — shared optimization release
 
 Fresh settings enable Internal Resolution at 4x. The Mods selector offers 1x through 32x; saved choices are preserved, and GPU texture and memory limits still apply. Disabling the mod selects native resolution.
